@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "id": "hard",
+  "title": "கடினம்",
+  "description": "Hard puzzles. Not in manifest.json until one is published.",
+  "sort_order": 4
+}

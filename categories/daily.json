@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "id": "daily",
+  "title": "தினசரி புதிர்",
+  "description": "One puzzle per date, published in Asia/Kolkata time.",
+  "sort_order": 1
+}

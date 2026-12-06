@@ -1,0 +1,30 @@
+{
+  "content_version": 1,
+  "schema_version": 1,
+  "latest_date": "2026-12-08",
+  "timezone": "Asia/Kolkata",
+  "puzzles": [
+    {
+      "id": "puzzle_20261206",
+      "date": "2026-12-06",
+      "title": "புதிர் 3",
+      "category": "daily",
+      "url": "puzzles/2026/12/06.json",
+      "description": "Sample puzzle - replace with real content."
+    },
+    {
+      "id": "puzzle_20261207",
+      "date": "2026-12-07",
+      "title": "புதிர் 4",
+      "category": "daily",
+      "url": "puzzles/2026/12/07.json"
+    },
+    {
+      "id": "puzzle_20261208",
+      "date": "2026-12-08",
+      "title": "புதிர் 5",
+      "category": "daily",
+      "url": "puzzles/2026/12/08.json"
+    }
+  ]
+}

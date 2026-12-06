@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "id": "medium",
+  "title": "நடுத்தரம்",
+  "description": "Medium puzzles. Not in manifest.json until one is published.",
+  "sort_order": 3
+}
