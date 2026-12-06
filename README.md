@@ -81,6 +81,7 @@ stored in this repository. The manifest is then
 | puzzles[].category | One of the ids in `categories/`. |
 | puzzles[].url | Relative path, no leading `/`, no `..`, no `http`. Must be `puzzles/YYYY/MM/DD.json` matching `date`. |
 | puzzles[].description | Optional. |
+| puzzles[].version | Optional integer, default `1`. Raise it when you change an already published puzzle so apps download it again. |
 
 ## Puzzle format (`puzzles/YYYY/MM/DD.json`)
 
@@ -136,6 +137,7 @@ Before publishing, confirm every item:
 - [ ] Crossing words share the same letter; no two same-axis words overlap;
       no two words have the same direction and start cell.
 - [ ] Manifest `url` is relative and the file exists at that path.
+- [ ] If an existing puzzle was edited, its `version` in the manifest is raised.
 - [ ] `latest_date` is the newest date in the manifest, and `content_version`
       is increased.
 - [ ] Categories used in the manifest exist in `categories/`.
@@ -177,6 +179,20 @@ Before publishing, confirm every item:
    cached copy.
 
 No GitHub Actions or scripts are required; Pages deploys the branch directly.
+
+## Troubleshooting
+
+- Manifest or puzzle URL shows 404: Pages is not enabled yet, or the file path
+  does not match the manifest `url`. Check Settings > Pages (`main`, `/ (root)`).
+- Change not visible: hard refresh (Ctrl+F5) and wait a few minutes.
+- App ignores a new puzzle: its `date` is in the future (India time), it is
+  missing from `manifest.json`, or the 15 minute sync interval has not passed
+  (use the app's refresh button).
+- App keeps an old copy of an edited puzzle: raise that entry's `version`.
+- Tamil appears as backslash-u codes: re-save the file as UTF-8 with real
+  Tamil text.
+
+More: `docs/content_delivery.md` in the app repository.
 
 ## Values the Flutter app needs
 
