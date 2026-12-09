@@ -1,9 +1,16 @@
 {
-  "content_version": 15,
+  "content_version": 16,
   "schema_version": 1,
   "latest_date": "2026-12-10",
   "timezone": "Asia/Kolkata",
   "puzzles": [
+    {
+      "id": "puzzle_20261208",
+      "date": "2026-12-08",
+      "title": "புதிர் 08",
+      "category": "daily",
+      "url": "puzzles/2026/12/08.json"
+    },
     {
       "id": "puzzle_20261209",
       "date": "2026-12-09",
