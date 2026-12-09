@@ -12,6 +12,7 @@ tamil_crossword_data/
 ├── manifest.json            index of every published puzzle
 ├── puzzles/
 │   └── YYYY/MM/DD.json      one file per puzzle, by publication date
+                         (several a day: DD_01.json, DD_02.json, ...)
 ├── categories/              daily, easy, medium, hard definitions
 └── README.md
 ```
@@ -79,7 +80,7 @@ stored in this repository. The manifest is then
 | puzzles[].date | `yyyy-MM-dd`, equals the `date` inside the puzzle file. |
 | puzzles[].title | Non-empty. |
 | puzzles[].category | One of the ids in `categories/`. |
-| puzzles[].url | Relative path, no leading `/`, no `..`, no `http`. Must be `puzzles/YYYY/MM/DD.json` matching `date`. |
+| puzzles[].url | Relative path, no leading `/`, no `..`, no `http`. Must be `puzzles/YYYY/MM/DD.json`, or `DD_NN.json` when a day has several puzzles, matching `date`. |
 | puzzles[].description | Optional. |
 | puzzles[].version | Optional integer, default `1`. Raise it when you change an already published puzzle so apps download it again. |
 
@@ -118,15 +119,15 @@ This is exactly the format of the Flutter models `PuzzleContentModel` and
 - Add a category by adding a new file in `categories/`.
 - Only use a category in `manifest.json` once at least one puzzle of that
   category is published. Unused categories stay out of the manifest.
-- `daily` puzzles have one puzzle per date. Other categories may share dates.
+- A date may have several puzzles, in any category. Name them `DD_01.json`, `DD_02.json` with ids `puzzle_YYYYMMDD_01`, `_02`; the app lists them in id order.
 
 ## Validation checklist
 
 Before publishing, confirm every item:
 
 - [ ] Puzzle `id` is unique across the manifest and equals the manifest `id`.
-- [ ] Puzzle `date` is unique among `daily` puzzles and equals the manifest `date`.
-- [ ] File path is `puzzles/YYYY/MM/DD.json` matching `date`.
+- [ ] Puzzle `date` equals the manifest `date`.
+- [ ] File path is `puzzles/YYYY/MM/DD.json` (or `DD_NN.json`) matching `date`.
 - [ ] JSON syntax is valid (no trailing commas, straight quotes).
 - [ ] File is saved as **UTF-8** and Tamil is written as readable Tamil, not
       `\uXXXX` escapes.
