@@ -1,5 +1,5 @@
 {
-  "content_version": 24,
+  "content_version": 25,
   "schema_version": 1,
   "latest_date": "2026-12-17",
   "timezone": "Asia/Kolkata",
@@ -45,6 +45,13 @@
       "title": "புதிர் 22",
       "category": "daily",
       "url": "puzzles/2026/12/06.json"
+    },
+    {
+      "id": "puzzle_20261207",
+      "date": "2026-12-07",
+      "title": "புதிர் 24",
+      "category": "daily",
+      "url": "puzzles/2026/12/07.json"
     },
     {
       "id": "puzzle_20261208",
