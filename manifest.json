@@ -1,9 +1,51 @@
 {
-  "content_version": 23,
+  "content_version": 24,
   "schema_version": 1,
   "latest_date": "2026-12-17",
   "timezone": "Asia/Kolkata",
   "puzzles": [
+    {
+      "id": "puzzle_20261201",
+      "date": "2026-12-01",
+      "title": "புதிர் 18",
+      "category": "daily",
+      "url": "puzzles/2026/12/01.json"
+    },
+    {
+      "id": "puzzle_20261202",
+      "date": "2026-12-02",
+      "title": "புதிர் 19",
+      "category": "daily",
+      "url": "puzzles/2026/12/02.json"
+    },
+    {
+      "id": "puzzle_20261203",
+      "date": "2026-12-03",
+      "title": "புதிர் 20",
+      "category": "daily",
+      "url": "puzzles/2026/12/03.json"
+    },
+    {
+      "id": "puzzle_20261204",
+      "date": "2026-12-04",
+      "title": "புதிர் 21",
+      "category": "daily",
+      "url": "puzzles/2026/12/04.json"
+    },
+    {
+      "id": "puzzle_20261205",
+      "date": "2026-12-05",
+      "title": "புதிர் 23",
+      "category": "daily",
+      "url": "puzzles/2026/12/05.json"
+    },
+    {
+      "id": "puzzle_20261206",
+      "date": "2026-12-06",
+      "title": "புதிர் 22",
+      "category": "daily",
+      "url": "puzzles/2026/12/06.json"
+    },
     {
       "id": "puzzle_20261208",
       "date": "2026-12-08",
