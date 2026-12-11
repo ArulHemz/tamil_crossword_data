@@ -1,7 +1,7 @@
 {
-  "content_version": 22,
+  "content_version": 23,
   "schema_version": 1,
-  "latest_date": "2026-12-16",
+  "latest_date": "2026-12-17",
   "timezone": "Asia/Kolkata",
   "puzzles": [
     {
@@ -66,6 +66,13 @@
       "title": "புதிர் 16",
       "category": "daily",
       "url": "puzzles/2026/12/16.json"
+    },
+    {
+      "id": "puzzle_20261217",
+      "date": "2026-12-17",
+      "title": "புதிர் 17",
+      "category": "daily",
+      "url": "puzzles/2026/12/17.json"
     }
   ]
 }
