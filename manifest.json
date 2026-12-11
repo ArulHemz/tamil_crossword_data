@@ -1,5 +1,5 @@
 {
-  "content_version": 25,
+  "content_version": 33,
   "schema_version": 1,
   "latest_date": "2026-12-17",
   "timezone": "Asia/Kolkata",
@@ -7,51 +7,58 @@
     {
       "id": "puzzle_20261201",
       "date": "2026-12-01",
-      "title": "புதிர் 18",
+      "title": "புதிர் 01",
       "category": "daily",
-      "url": "puzzles/2026/12/01.json"
+      "url": "puzzles/2026/12/01.json",
+      "version": 2
     },
     {
       "id": "puzzle_20261202",
       "date": "2026-12-02",
-      "title": "புதிர் 19",
+      "title": "புதிர் 02",
       "category": "daily",
-      "url": "puzzles/2026/12/02.json"
+      "url": "puzzles/2026/12/02.json",
+      "version": 2
     },
     {
       "id": "puzzle_20261203",
       "date": "2026-12-03",
-      "title": "புதிர் 20",
+      "title": "புதிர் 03",
       "category": "daily",
-      "url": "puzzles/2026/12/03.json"
+      "url": "puzzles/2026/12/03.json",
+      "version": 2
     },
     {
       "id": "puzzle_20261204",
       "date": "2026-12-04",
-      "title": "புதிர் 21",
+      "title": "புதிர் 04",
       "category": "daily",
-      "url": "puzzles/2026/12/04.json"
+      "url": "puzzles/2026/12/04.json",
+      "version": 2
     },
     {
       "id": "puzzle_20261205",
       "date": "2026-12-05",
-      "title": "புதிர் 23",
+      "title": "புதிர் 05",
       "category": "daily",
-      "url": "puzzles/2026/12/05.json"
+      "url": "puzzles/2026/12/05.json",
+      "version": 2
     },
     {
       "id": "puzzle_20261206",
       "date": "2026-12-06",
-      "title": "புதிர் 22",
+      "title": "புதிர் 06",
       "category": "daily",
-      "url": "puzzles/2026/12/06.json"
+      "url": "puzzles/2026/12/06.json",
+      "version": 2
     },
     {
       "id": "puzzle_20261207",
       "date": "2026-12-07",
-      "title": "புதிர் 24",
+      "title": "புதிர் 07",
       "category": "daily",
-      "url": "puzzles/2026/12/07.json"
+      "url": "puzzles/2026/12/07.json",
+      "version": 2
     },
     {
       "id": "puzzle_20261208",
@@ -63,9 +70,10 @@
     {
       "id": "puzzle_20261209",
       "date": "2026-12-09",
-      "title": "புதிர் 9",
+      "title": "புதிர் 09",
       "category": "daily",
-      "url": "puzzles/2026/12/09.json"
+      "url": "puzzles/2026/12/09.json",
+      "version": 2
     },
     {
       "id": "puzzle_20261210",
