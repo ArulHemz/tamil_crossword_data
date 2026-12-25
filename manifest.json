@@ -1,7 +1,7 @@
 {
-  "content_version": 35,
+  "content_version": 36,
   "schema_version": 1,
-  "latest_date": "2026-12-26",
+  "latest_date": "2027-01-04",
   "timezone": "Asia/Kolkata",
   "puzzles": [
     {
@@ -193,6 +193,69 @@
       "title": "புதிர் 26",
       "category": "daily",
       "url": "puzzles/2026/12/26.json"
+    },
+    {
+      "id": "puzzle_20261227",
+      "date": "2026-12-27",
+      "title": "புதிர் 27",
+      "category": "daily",
+      "url": "puzzles/2026/12/27.json"
+    },
+    {
+      "id": "puzzle_20261228",
+      "date": "2026-12-28",
+      "title": "புதிர் 28",
+      "category": "daily",
+      "url": "puzzles/2026/12/28.json"
+    },
+    {
+      "id": "puzzle_20261229",
+      "date": "2026-12-29",
+      "title": "புதிர் 29",
+      "category": "daily",
+      "url": "puzzles/2026/12/29.json"
+    },
+    {
+      "id": "puzzle_20261230",
+      "date": "2026-12-30",
+      "title": "புதிர் 30",
+      "category": "daily",
+      "url": "puzzles/2026/12/30.json"
+    },
+    {
+      "id": "puzzle_20261231",
+      "date": "2026-12-31",
+      "title": "புதிர் 31",
+      "category": "daily",
+      "url": "puzzles/2026/12/31.json"
+    },
+    {
+      "id": "puzzle_20270101",
+      "date": "2027-01-01",
+      "title": "புதிர் 1",
+      "category": "daily",
+      "url": "puzzles/2027/01/01.json"
+    },
+    {
+      "id": "puzzle_20270102",
+      "date": "2027-01-02",
+      "title": "புதிர் 2",
+      "category": "daily",
+      "url": "puzzles/2027/01/02.json"
+    },
+    {
+      "id": "puzzle_20270103",
+      "date": "2027-01-03",
+      "title": "புதிர் 3",
+      "category": "daily",
+      "url": "puzzles/2027/01/03.json"
+    },
+    {
+      "id": "puzzle_20270104",
+      "date": "2027-01-04",
+      "title": "புதிர் 4",
+      "category": "daily",
+      "url": "puzzles/2027/01/04.json"
     }
   ]
 }
